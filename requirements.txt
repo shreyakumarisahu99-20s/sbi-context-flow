@@ -1,0 +1,8 @@
+langgraph>=0.1.0
+crewai>=0.30.0
+kafka-python>=2.0.2
+nemoguardrails>=0.8.0
+qdrant-client>=1.9.0
+redis>=5.0.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
